@@ -164,6 +164,11 @@ footer{
     padding: 10px;
 }
 
+.me {
+    display: flex;
+    flex-direction: column;
+}
+
 small a{
     color: var(--small-text-color);
     font-size: 0.6rem;
@@ -218,6 +223,28 @@ figure img{
 @media (min-width: 40em) {
     :root{
         --border-color: red;
+    }
+
+    figure {
+        width: 50%;
+        text-align: center;
+        align-self: center;
+    }
+
+
+    .img-mid {
+        width: 100%;
+    }
+
+    .me{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .me > * {
+        flex: 1;
     }
 }
 
