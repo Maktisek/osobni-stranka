@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e3a823fe-e9b6-423a-8036-a4247b4e3d8c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/ACCESSIBILITY.md" beforeDir="false" afterPath="$PROJECT_DIR$/ACCESSIBILITY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/style.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +39,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "reduced-motion",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/WA/osobni-stranka/img",
     "node.js.detected.package.eslint": "true",
