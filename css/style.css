@@ -356,7 +356,13 @@ figure img {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    /* TODO */
+    html{
+        scroll-behavior: auto;
+    }
+
+    a:hover, a:focus-visible {
+        transform: scale(1.0);
+    }
 }
 
 @media (prefers-reduced-transparency: reduce) {
