@@ -376,8 +376,8 @@ figure img {
         --text-color: #ffffff;
         --small-text-color: #ffffff;
         --quote-color: #ffffff;
-        --link-color: #ffff00;
-        --link-color-hover: #80ffff;
+        --link-color: #00e4ff;
+        --link-color-hover: #fff200;
         --border-color: #ffffff;
         --card-background: #000000;
         --thead-background: #1a1a1a;
@@ -386,5 +386,22 @@ figure img {
 }
 
 @media (forced-colors: active) {
-    /* TODO */
+    a:hover{
+        transition: none;
+        outline: 2px solid Highlight;
+        outline-offset: 2px;
+    }
+
+    .card,
+    header,
+    table,
+    th,
+    td {
+        border: 2px solid CanvasText;
+    }
+
+    a:focus-visible{
+        outline: 3px solid Highlight;
+        outline-offset: 2px;
+    }
 }
