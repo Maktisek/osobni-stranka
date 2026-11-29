@@ -306,7 +306,17 @@ figure img{
 
 @media (prefers-color-scheme: dark) {
     :root {
-        /* TODO */
+        --body-color: #12151a;
+        --link-color: #f1f5f9;
+        --link-color-hover: #7aa2f7;
+        --quote-color: #9ca3af;
+        --border-color: rgb(90, 102, 122);
+        --card-background: rgba(148, 163, 184, 0.12);
+        --thead-background: rgba(148, 163, 184, 0.18);
+        --header-background: rgba(30, 36, 46, 0.82);
+        --shadow: rgba(0, 0, 0, 0.55);
+        --text-color: #e6e8ec;
+        --small-text-color: #9ca3af;
     }
 }
 
