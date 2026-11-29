@@ -123,7 +123,7 @@ q::before, q::after {
     flex-direction: column;
 }
 
-.card article, .card section {
+.card div, .card section {
     display: flex;
     padding: 0.7rem;
     gap: 1rem;
