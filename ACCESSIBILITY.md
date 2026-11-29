@@ -19,13 +19,13 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 ## Test media rules
 
-| Nastavení | Co jsem při emulaci viděl | V pořádku |
-| --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| Nastavení | Co jsem při emulaci viděl                                           | V pořádku                        |
+| --- |---------------------------------------------------------------------|----------------------------------|
+| prefers-color-scheme: dark | Tmavé pozadí, bílý text, tmavší odstíny modré                       | ANO                              |
+| prefers-contrast: more | Vyšší kontrast mezi textem a pozadím, vynikající a podtržené odkazy | ANO, jak pro white tak dark mode |
+| prefers-reduced-motion: reduce | TODO                                                                | TODO                             |
+| prefers-reduced-transparency: reduce | TODO                                                                | TODO                             |
+| forced-colors: active | TODO                                                                | TODO                             |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
