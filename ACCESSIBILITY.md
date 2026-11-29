@@ -24,8 +24,8 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | prefers-color-scheme: dark | Tmavé pozadí, bílý text, tmavší odstíny modré                                                                                     | ANO                              |
 | prefers-contrast: more | Vyšší kontrast mezi textem a pozadím, vynikající a podtržené odkazy                                                               | ANO, jak pro white tak dark mode |
 | prefers-reduced-motion: reduce | Při najetí na odkaz se text odkazu nezvětšil, barvy se při najetí mění instantně a po kliknutí na odkaz jsem byl přesměrován hned | ANO                              |
-| prefers-reduced-transparency: reduce | TODO                                                                                                                              | TODO                             |
-| forced-colors: active | TODO                                                                                                                              | TODO                             |
+| prefers-reduced-transparency: reduce | Nic, žádná změna, stránka v základu neobsahuje průhledné prvky                                                                    | TODO                             |
+| forced-colors: active | TODO                                                                                                                              | ANO                              |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
