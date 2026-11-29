@@ -320,6 +320,36 @@ figure img {
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    a:hover, a:focus-visible {
+        transform: scale(1.0);
+    }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    @media (prefers-reduced-transparency: reduce) {
+        :root {
+            --card-background: #cfd2d6;
+            --thead-background: #cfd2d6;
+            --header-background: #9299a5;
+        }
+    }
+
+}
+
+@media (prefers-color-scheme: dark) and (prefers-reduced-transparency: reduce) {
+    :root {
+        --card-background: #222731;
+        --thead-background: #2b323f;
+        --header-background: #1c222c;
+    }
+}
+
+
 @media (prefers-contrast: more) {
     :root {
         --body-color: #ffffff;
@@ -353,20 +383,6 @@ figure img {
         --thead-background: #1a1a1a;
         --header-background: #000000;
     }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html{
-        scroll-behavior: auto;
-    }
-
-    a:hover, a:focus-visible {
-        transform: scale(1.0);
-    }
-}
-
-@media (prefers-reduced-transparency: reduce) {
-    /* TODO */
 }
 
 @media (forced-colors: active) {
