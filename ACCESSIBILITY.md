@@ -24,8 +24,8 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | prefers-color-scheme: dark | Tmavé pozadí, bílý text, tmavší odstíny modré                                                                                     | ANO                              |
 | prefers-contrast: more | Vyšší kontrast mezi textem a pozadím, vynikající a podtržené odkazy                                                               | ANO, jak pro white tak dark mode |
 | prefers-reduced-motion: reduce | Při najetí na odkaz se text odkazu nezvětšil, barvy se při najetí mění instantně a po kliknutí na odkaz jsem byl přesměrován hned | ANO                              |
-| prefers-reduced-transparency: reduce | Nic, žádná změna, stránka v základu neobsahuje průhledné prvky                                                                    | ANO                              |
-| forced-colors: active | Stránka vypadá podobně jako při more contrast mode, při hoveru či focusu jsou odkazy obaleny borderem                             | ANO                              |
+| prefers-reduced-transparency: reduce | Poloprůhledná pozadí karet a hlavičky (rgba) se nahradila plnou neprůhlednou barvou a vypnulo se rozostření (backdrop-filter: none).                                                                    | ANO                              |
+| forced-colors: active | Prohlížeč vynutil systémové barvy a zmizely stíny; okraje karet, tabulky, hlavičky i fokus při ovládání klávesnicí zůstaly jasně viditelné.                             | ANO                              |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
