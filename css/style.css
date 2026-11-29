@@ -148,7 +148,7 @@ footer{
     border: 2px solid var(--border-color);
     border-radius: 8px;
     background-color: var(--card-background);
-    margin: 5px 0 5px 0;
+    margin: 15px 0 5px 0;
 }
 
 .site-footer{
@@ -221,10 +221,6 @@ figure img{
 
 
 @media (min-width: 40em) {
-    :root{
-        --border-color: red;
-    }
-
     figure {
         width: 50%;
         text-align: center;
@@ -246,17 +242,65 @@ figure img{
     .me > * {
         flex: 1;
     }
+
+    p{
+        font-size: 1rem;
+    }
 }
 
 @media (min-width: 60em) {
-    :root{
-        --border-color: blue;
+    p{
+        line-height: 1.3;
+        font-size: 1.2rem;
+    }
+
+    h1{
+        text-align: center;
+        font-size: 2.4rem;
+    }
+
+    h2{
+        font-size: 1.8rem;
+    }
+
+    h3{
+        font-size: 1.4rem;
+    }
+
+    q{
+        font-size: 1.2rem;
+    }
+
+    nav ul li{
+        font-size: 1.2rem;
+    }
+
+    figcaption{
+        font-size: 1rem;
+    }
+
+    small a{
+        font-size: 0.9rem;
+    }
+
+    .dovednosti {
+        font-size: 1.2rem;
     }
 }
 
 @media (min-width: 80em) {
-    :root{
-        --border-color: green;
+    .img-mid{
+        max-width: 60%;
+    }
+
+    .me > figure{
+        flex: 0 0 auto;
+        width: 35%;
+        margin: 0;
+    }
+
+    body{
+        max-width: 60%;
     }
 }
 

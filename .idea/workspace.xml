@@ -40,7 +40,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "tmavy-rezim",
+    "git-widget-placeholder": "sirka",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/WA/osobni-stranka/img",
     "node.js.detected.package.eslint": "true",
@@ -76,6 +76,7 @@
       <workItem from="1795541103103" duration="101000" />
       <workItem from="1795622375507" duration="5181000" />
       <workItem from="1795707782254" duration="1712000" />
+      <workItem from="1795940690820" duration="1890000" />
     </task>
     <servers />
   </component>
