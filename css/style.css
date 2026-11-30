@@ -95,7 +95,7 @@ h3 {
 }
 
 figcaption {
-    font-size: 0.6rem;
+    font-size: 0.85rem;
     text-align: center;
 }
 
@@ -171,7 +171,8 @@ footer {
 
 small a {
     color: var(--small-text-color);
-    font-size: 0.6rem;
+    font-size: 0.85rem;
+    padding: 8px 0;
 }
 
 small a:hover {
@@ -331,15 +332,13 @@ figure img {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-    @media (prefers-reduced-transparency: reduce) {
-        :root {
-            --card-background: #cfd2d6;
-            --thead-background: #cfd2d6;
-            --header-background: #9299a5;
-        }
+    :root {
+        --card-background: #cfd2d6;
+        --thead-background: #cfd2d6;
+        --header-background: #9299a5;
     }
-
 }
+
 
 @media (prefers-color-scheme: dark) and (prefers-reduced-transparency: reduce) {
     :root {
@@ -386,7 +385,7 @@ figure img {
 }
 
 @media (forced-colors: active) {
-    a:hover{
+    a:hover {
         transition: none;
         outline: 2px solid Highlight;
         outline-offset: 2px;
@@ -400,7 +399,7 @@ figure img {
         border: 2px solid CanvasText;
     }
 
-    a:focus-visible{
+    a:focus-visible {
         outline: 3px solid Highlight;
         outline-offset: 2px;
     }
