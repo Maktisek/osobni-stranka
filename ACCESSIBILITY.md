@@ -10,11 +10,11 @@
 
 ## Nalezené problémy a jejich opravy
 
-| Problém                                                | Jak jsem ho našel        | Oprava (commit) | Kritérium WCAG                                                     |
-|--------------------------------------------------------|--------------------------| --- |--------------------------------------------------------------------|
-| Gramatické chyby v textu                               | Kontrola skrze Gemini AI | `bdd5f78` | --------------------------------------------------------                                              |
-| Zduplikované media query pro reduced transparency      | W3C CSS Validator        | `b4ecb92` | --------------------------------------------------------                                              |
-| Na menších zařízení byly některé odkazy až příliš malé | Rada od Gemini AI        | `4664be1` | `1.4.4` (velikost písma ve figcaption) a  `2.5.8` (klikací plocha) |
+| Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
+| --- | --- | --- | --- |
+| Chybějící označení cizojazyčných názvů projektů (`lang="en"`) | Ruční revize kódu | `bdd5f78` | `3.1.2` |
+| Zduplikované media query pro `prefers-reduced-transparency` | W3C CSS Validator | `b4ecb92` | - |
+| Malá klikací plocha odkazu v patičce a drobné písmo popisků | Ruční kontrola responzivity | `4664be1` | `1.4.4`, `2.5.8` |
 
 ## Test media rules
 
