@@ -76,7 +76,7 @@ a {
     color: var(--link-color);
 }
 
-a:hover, a:focus-visible {
+a:focus-visible {
     color: var(--link-color-hover);
     transform: scale(1.01);
 }
@@ -175,9 +175,6 @@ small a {
     padding: 8px 0;
 }
 
-small a:hover {
-    color: var(--text-color);
-}
 
 .dovednosti {
     width: 100%;
@@ -220,6 +217,16 @@ figure img {
     border: 2px solid var(--border-color);
 }
 
+@media (hover: hover){
+    small a:hover {
+        color: var(--text-color);
+    }
+
+    a:hover{
+        color: var(--link-color-hover);
+        transform: scale(1.01);
+    }
+}
 
 @media (min-width: 40em) {
     body{
@@ -388,13 +395,15 @@ figure img {
     }
 }
 
-@media (forced-colors: active) {
+@media (forced-colors: active) and (hover:hover){
     a:hover {
         transition: none;
         outline: 2px solid Highlight;
         outline-offset: 2px;
     }
+}
 
+@media (forced-colors: active) {
     .card,
     header,
     table,
