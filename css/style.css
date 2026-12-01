@@ -26,7 +26,7 @@ html {
 
 body {
     font-family: 'Roboto Mono', monospace;
-    max-width: 75%;
+    max-width: 95%;
     margin: 0 auto;
     background-color: var(--body-color);
     font-size: 0.9rem;
@@ -76,7 +76,7 @@ a {
     color: var(--link-color);
 }
 
-a:hover, a:focus-visible {
+a:focus-visible {
     color: var(--link-color-hover);
     transform: scale(1.01);
 }
@@ -175,9 +175,6 @@ small a {
     padding: 8px 0;
 }
 
-small a:hover {
-    color: var(--text-color);
-}
 
 .dovednosti {
     width: 100%;
@@ -220,8 +217,22 @@ figure img {
     border: 2px solid var(--border-color);
 }
 
+@media (hover: hover){
+    small a:hover {
+        color: var(--text-color);
+    }
+
+    a:hover{
+        color: var(--link-color-hover);
+        transform: scale(1.01);
+    }
+}
 
 @media (min-width: 40em) {
+    body{
+        max-width: 80%;
+    }
+
     figure {
         width: 50%;
         text-align: center;
@@ -384,13 +395,15 @@ figure img {
     }
 }
 
-@media (forced-colors: active) {
+@media (forced-colors: active) and (hover:hover){
     a:hover {
         transition: none;
         outline: 2px solid Highlight;
         outline-offset: 2px;
     }
+}
 
+@media (forced-colors: active) {
     .card,
     header,
     table,
